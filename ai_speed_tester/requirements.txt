@@ -1,0 +1,4 @@
+PyQt6==6.6.1
+SQLAlchemy==2.0.25
+httpx==0.26.0
+matplotlib==3.8.2
